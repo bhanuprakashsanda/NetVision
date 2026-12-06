@@ -1,0 +1,8 @@
+<nav class="page-nav" aria-label="Main navigation">
+    <a href="/" class="{{ 'active' if request.path == '/' else '' }}">Dashboard</a>
+    <a href="/packets" class="{{ 'active' if request.path == '/packets' else '' }}">Live Packets</a>
+    <a href="/analytics" class="{{ 'active' if request.path == '/analytics' else '' }}">Analytics</a>
+    <a href="/alerts" class="{{ 'active' if request.path == '/alerts' else '' }}">Alerts</a>
+    <a href="/network" class="{{ 'active' if request.path == '/network' else '' }}">Network Info</a>
+    <a href="/about" class="{{ 'active' if request.path == '/about' else '' }}">About</a>
+</nav>

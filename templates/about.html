@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="page-shell" data-page="about">
+        {% include "_page_nav.html" %}
+        <header class="page-header">
+            <h1>About NetVision</h1>
+            <p>A learning-focused dashboard for observing and understanding network traffic.</p>
+        </header>
+        <section class="page-section">
+            <h2>How it works</h2>
+            <ol class="workflow-list">
+                <li>Start live capture on a network interface, or choose Demo Mode for generated sample traffic.</li>
+                <li>Scapy reads packets and NetVision records their time, endpoints, protocol, size, and available details.</li>
+                <li>The analyzer summarizes traffic and checks for rule-based patterns such as a source contacting many ports.</li>
+                <li>The dashboard requests updates from the Flask API and displays packet records, statistics, and alerts.</li>
+            </ol>
+        </section>
+        <section class="page-section">
+            <h2>Protocols you may see</h2>
+            <div class="info-grid">
+                <article class="info-card"><h3>TCP</h3><p>Connection-oriented traffic commonly used by web pages and file transfers.</p></article>
+                <article class="info-card"><h3>UDP</h3><p>Connectionless traffic often used by DNS, streaming, and real-time applications.</p></article>
+                <article class="info-card"><h3>ICMP</h3><p>Network control and diagnostic messages, including ping requests and replies.</p></article>
+                <article class="info-card"><h3>DNS</h3><p>Queries that help translate domain names into network addresses.</p></article>
+                <article class="info-card"><h3>ARP</h3><p>Local network messages used to find the hardware address associated with an IP address.</p></article>
+            </div>
+        </section>
+        <p class="page-message">NetVision observes traffic; it does not block it. Alerts are indicators for investigation, not proof of malicious activity. Packet records are kept in memory while the app runs.</p>
+    </main>
+</body>
+</html>
